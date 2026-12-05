@@ -1,127 +1,83 @@
-<div align="center"><img src="./ratan-official-logo.webp" width="150" alt="Ratan Chinese Logo"/>🥢 RATAN CHINESE
-
-Modern Restaurant & Digital Dining Experience
-
-Designed & Developed by VOXX DIGITAL
-
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"Vercel" (https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-""Live Website" (https://img.shields.io/badge/EXPLORE-LIVE_WEBSITE-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://ratanchinese.vercel.app)
+<div align="center">
+  <img src="./ratan-official-logo.webp" width="220" alt="Ratan Chinese logo" />
+  <h1>RATAN CHINESE</h1>
+  <h3>Modern Restaurant &amp; Digital Dining Experience</h3>
+  <p>Designed &amp; Developed by <a href="https://github.com/VOXX-DIGITAL"><strong>VOXX DIGITAL</strong></a></p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
+  <p><a href="https://ratanchinese.vercel.app"><img src="https://img.shields.io/badge/EXPLORE-LIVE_WEBSITE-DC2626?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Live website" /></a></p>
+  <p><em>Transforming traditional hospitality into a modern digital experience.</em></p>
+</div>
 
 ---
 
-Transforming traditional hospitality into a modern digital experience.
+## Project Overview
 
-</div>📖 Project Overview
+Ratan Chinese is a restaurant website developed by VOXX DIGITAL to bring restaurant discovery, digital menus and customer interactions into a unified online experience. The project combines hospitality-focused design with modern frontend development.
 
-Ratan Chinese is a restaurant website developed by VOXX DIGITAL to bring restaurant discovery, digital menus and customer interactions into a unified online experience.
+## Key Features
 
-The project combines hospitality-focused design with modern frontend development, creating a convenient interface for customers to explore the restaurant and its offerings.
-
-✨ Key Features
-
-- Interactive digital food menu
-- Food ordering cart
-- WhatsApp ordering integration
-- Table reservation requests
+- Interactive digital food menu and shopping cart
+- WhatsApp and email ordering requests
 - Pickup, delivery and dine-in options
+- Table reservation requests
 - Restaurant image gallery
-- Business hours display
-- Location and contact integration
-- Mobile-friendly interface
-- Custom restaurant branding
-- Dedicated 404 error page
-- Cloud deployment through Vercel
+- Business hours and location information
+- Mobile-friendly navigation and custom branding
+- Dedicated 404 page and Vercel deployment
 
-🎯 Project Objectives
+## Technology Stack
 
-- Establish a professional digital presence for the restaurant.
-- Simplify menu browsing and customer enquiries.
-- Improve accessibility across mobile and desktop devices.
-- Combine restaurant branding with functional web development.
-- Demonstrate practical digital solutions for the hospitality industry.
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,git,github,vercel&amp;theme=dark" alt="Technology stack" /></p>
 
-🛠️ Technology Stack
+| Technology | Purpose |
+| --- | --- |
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive layouts |
+| JavaScript | Interactive frontend functionality |
+| Git & GitHub | Version control and source management |
+| Vercel | Hosting and deployment |
 
-<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,git,github,vercel&theme=dark" alt="Technology Stack"/></div>Technology| Purpose
-HTML5| Website structure
-CSS3| Styling, layout and responsive design
-JavaScript| Interactive frontend functionality
-Git| Version control
-GitHub| Source code management
-Vercel| Website hosting and deployment
+## Getting Started
 
-📂 Project Structure
+Clone or download this repository using the **Code** button on GitHub. Open a terminal in the project directory and run:
 
-ratan-chinese-website/
-├── assets/
-├── css/
-├── js/
-├── index.html
-├── 404.html
-├── ratan-official-logo.webp
-├── vercel.json
-└── README.md
-
-🚀 Getting Started
-
-Clone the repository:
-
-git clone https://github.com/VOXX-DIGITAL/ratan-chinese-website.git
-
-Navigate to the project directory:
-
-cd ratan-chinese-website
-
-Open "index.html" in your browser or use a local development server:
-
+```bash
 python -m http.server 8000
+```
 
-Visit:
+Visit `http://localhost:8000` in your browser.
 
-http://localhost:8000
+## Live Deployment
 
-🌐 Live Deployment
+[Visit Ratan Chinese](https://ratanchinese.vercel.app)
 
-The project is hosted on Vercel.
+## Project Scope
 
-Live website: https://ratanchinese.vercel.app
+Ordering and reservation features are request-based. They do not imply automatically confirmed bookings or integrated payment processing.
 
-📌 Project Scope
+## Future Enhancements
 
-This project focuses on frontend restaurant experiences and customer request workflows. Ordering and reservation requests should not be interpreted as automatically confirmed bookings or integrated online payment processing.
-
-💡 Future Enhancements
-
-- Restaurant administration dashboard
 - Database-driven menu management
+- Restaurant administration dashboard
 - Real-time order tracking
 - Online payment integration
-- Customer accounts
 - Automated reservation management
 - Multilingual support
-- Restaurant analytics dashboard
-
-👨‍💻 Developed By
-
-<div align="center"><img src="https://github.com/VOXX-DIGITAL.png" width="100" alt="VOXX DIGITAL"/>VOXX DIGITAL
-
-BUILD · AUTOMATE · SCALE
-
-Web Development • AI Integration • Automation • Digital Innovation
-
-""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/VOXX-DIGITAL)
-""Website" (https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://voxx.site)
-""Instagram" (https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" (https://www.instagram.com/voxx_site/)
-""Telegram" (https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)" (https://t.me/voxxsite)
 
 ---
 
-Beyond Code. Beyond Ordinary.
-
-© 2026 VOXX DIGITAL
-
+<div align="center">
+  <img src="https://github.com/VOXX-DIGITAL.png" width="100" alt="VOXX DIGITAL logo" />
+  <h2>VOXX DIGITAL</h2>
+  <h3>BUILD · AUTOMATE · SCALE</h3>
+  <p>Web Development · AI Integration · Automation · Digital Innovation</p>
+  <a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website" /></a>
+  <a href="https://www.instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
+  <a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
+  <p><strong>Beyond Code. Beyond Ordinary.</strong></p>
+  <p>© 2026 VOXX DIGITAL</p>
 </div>
